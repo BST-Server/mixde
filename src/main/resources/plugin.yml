@@ -1,0 +1,17 @@
+name: mixde
+version: '${version}'
+
+main: org.mcbst.mixde.Mixde
+api-version: '1.21.11'
+load: POSTWORLD
+folia-supported: true
+
+authors: [ BST Org ]
+commands:
+  video:
+    description: VideoPlayer compatibility command
+    usage: /video
+    permission: mixde.video
+permissions:
+  mixde.video:
+    default: op
